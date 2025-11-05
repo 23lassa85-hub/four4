@@ -1,0 +1,14 @@
+C:\Users\andre\mem4\bin\Debug\net9.0\mem4.exe
+C:\Users\andre\mem4\bin\Debug\net9.0\mem4.deps.json
+C:\Users\andre\mem4\bin\Debug\net9.0\mem4.runtimeconfig.json
+C:\Users\andre\mem4\bin\Debug\net9.0\mem4.dll
+C:\Users\andre\mem4\bin\Debug\net9.0\mem4.pdb
+C:\Users\andre\mem4\obj\Debug\net9.0\mem4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\mem4\obj\Debug\net9.0\mem4.AssemblyInfoInputs.cache
+C:\Users\andre\mem4\obj\Debug\net9.0\mem4.AssemblyInfo.cs
+C:\Users\andre\mem4\obj\Debug\net9.0\mem4.csproj.CoreCompileInputs.cache
+C:\Users\andre\mem4\obj\Debug\net9.0\mem4.dll
+C:\Users\andre\mem4\obj\Debug\net9.0\refint\mem4.dll
+C:\Users\andre\mem4\obj\Debug\net9.0\mem4.pdb
+C:\Users\andre\mem4\obj\Debug\net9.0\mem4.genruntimeconfig.cache
+C:\Users\andre\mem4\obj\Debug\net9.0\ref\mem4.dll
